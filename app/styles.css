@@ -1,0 +1,153 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+}
+
+section {
+  padding: 25px;
+  text-align: center;
+}
+
+section[style*="display: none"] {
+  display: none;
+}
+
+section > div:first-child,
+section > span:first-child {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+input,
+select {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+select {
+  background: #fff;
+  width: -webkit-fill-available;
+  max-width: 84%;
+}
+
+button,
+.main-btn {
+  background-color: #3498db;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin: 10px;
+}
+
+button:hover,
+.main-btn:hover {
+  background-color: #2980b9;
+}
+
+#backToHome1,
+#backToHome,
+#backToContact {
+  background-color: #7f8c8d;
+}
+
+#backToHome1:hover,
+#backToHome:hover,
+#backToContact:hover {
+  background-color: #636e72;
+}
+
+table {
+  width: 95%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+#loaderOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.spinner {
+  border: 6px solid #e0e0e0;
+  border-top: 6px solid #3498db;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.success-box {
+  display: none;
+  background: #eafaf1;
+  border-left: 6px solid #2ecc71;
+  color: #27ae60;
+  padding: 15px 20px;
+  margin: 20px auto;
+  width: 80%;
+  font-size: 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.required {
+  color: red;
+  font-weight: bold;
+}

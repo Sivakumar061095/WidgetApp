@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <script src="https://js.zohostatic.com/creator/widgets/version/2.0/widgetsdk-min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="account.js"></script>
+    <script src="contact.js"></script>
+  </head>
+  <body>
+    <div id="successMessage" class="success-box">
+      ✔️ Record submitted successfully!
+    </div>
+    <section id="home_screen">
+      <div><h2>Home Screen</h2></div>
+      <button id="accountBtn" class="main-btn" onclick="openAccountCreation()">
+        Account Creation
+      </button>
+      <button id="contactBtn" class="main-btn" onclick="openContactCreation()">
+        Contact Creation
+      </button>
+    </section>
+    <section id="account_creation" style="display: none">
+      <h2>Account Creation</h2>
+      <input id="companyname" placeholder="Company Name" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="companyaddress" placeholder="Company Address" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="website" placeholder="website" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="companycontact" placeholder="Company Contact" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <div>
+        <button id="accsubmitBtn" onclick="accountCreation()">Submit</button>
+      </div>
+      <div>
+        <button id="accountReport" onclick="showAccountReport() ">
+          Report
+        </button>
+      </div>
+      <div>
+        <button id="backToHome1" onclick="homeScreen()">Back</button>
+      </div>
+    </section>
+
+    <section id="account_report" style="display: none">
+      <h2>Account Report</h2>
+      <table id="myTable2" border="1" cellpadding="8" cellspacing="0"></table>
+      <button id="backToAccount" onclick="openAccountCreation()">Back</button>
+    </section>
+    <section id="contact_creation" style="display: none">
+      <h2>Contact Creation</h2>
+      <input id="firstname" placeholder="First Name" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="lastname" placeholder="Last Name" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="dob" type="date" placeholder="DOB" required /><span
+        class="required"
+      >
+        *</span
+      ><br />
+      <input id="phone" placeholder="Phone" required /><span class="required">
+        *</span
+      ><br />
+      <input id="email" placeholder="Email" required /><span class="required">
+        *</span
+      >
+
+      <br />
+
+      <select id="companynamelist" required>
+        <option value="">-- Select Company Name --</option>
+      </select>
+      <span class="required"> *</span>
+      <br />
+      <div>
+        <button id="submitBtn" onclick="contactCreation()">Submit</button>
+      </div>
+      <div>
+        <button id="contactReport" onclick="showContactReport()">Report</button>
+      </div>
+      <div>
+        <button id="backToHome" onclick="homeScreen()">Back</button>
+      </div>
+    </section>
+    <section id="contact_report" style="display: none">
+      <h2>Contact Report</h2>
+      <table id="myTable" border="1" cellpadding="8" cellspacing="0"></table>
+      <button id="backToContact" onclick="openContactCreation()">Back</button>
+    </section>
+    <div id="loaderOverlay" style="display: none">
+      <div class="spinner"></div>
+    </div>
+  </body>
+</html>
